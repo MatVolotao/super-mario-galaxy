@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descrição">
+    <meta name="keywords" content="palavras,separadas,por,virgulas">
+    <meta name="author" content="Matheus S. Volotão">
+    <title>Super Mario Galaxy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+    <header class="site-header">
+        <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+        <nav id="floating-nav" class="floating-nav" aria-label="Navegação principal" inert>
+            <a class="floating-nav__brand" href="#hero" aria-label="Super Mario Galaxy — Voltar ao topo">SMG</a>
+            <span class="floating-nav__divider" aria-hidden="true"></span>
+            <ul class="floating-nav__list">
+                <li class="floating-nav__item">
+                    <a class="floating-nav__link" href="#personagens">Personagens</a>
+                </li>
+                <li class="floating-nav__item">
+                    <a class="floating-nav__link" href="#trailers">Trailers</a>
+                </li>
+                <li class="floating-nav__item">
+                    <a class="floating-nav__link" href="#estreia">Estreia</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="hero" class="hero" aria-labelledby="hero-title">
+            <div class="hero__media" aria-hidden="true">
+                <div class="hero__planet">
+                    <video class="hero__planet-video" autoplay loop muted playsinline>
+                        <source src="assets/videos/planet-3d-alpha.webm" type="video/webm">
+                        <source src="assets/videos/planet-3d-min.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="hero__astronaut hero__astronaut--mario">
+                    <video class="hero__astronaut-video" autoplay loop muted playsinline>
+                        <source src="assets/videos/mario-clip-alpha.webm" type="video/webm">
+                        <source src="assets/videos/mario-clip-min.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="hero__astronaut hero__astronaut--yoshi">
+                    <video class="hero__astronaut-video hero__astronaut-video--mirrored" autoplay loop muted playsinline>
+                        <source src="assets/videos/yoshi-video-alpha.webm" type="video/webm">
+                        <source src="assets/videos/yoshi-video-min.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <img class="hero__luma hero__luma--left" src="assets/images/estrela-min.webp" alt="" aria-hidden="true">
+                <img class="hero__luma hero__luma--center" src="assets/images/estrela-min.webp" alt="" aria-hidden="true">
+                <img class="hero__luma hero__luma--right" src="assets/images/estrela-min.webp" alt="" aria-hidden="true">
+            </div>
+
+            <div class="hero__content">
+                <span class="hero__badge">NOS CINEMAS AGORA</span>
+                <h1 id="hero-title" class="hero__title">
+                    <span class="hero__title-line hero__title-line--primary">Super Mario</span>
+                    <span class="hero__title-line hero__title-line--accent">Galaxy: O Filme</span>
+                </h1>
+                <p class="hero__subtitle">UMA AVENTURA EPICA PELO COSMOS</p>
+                <a class="hero__cta" href="#trailers">
+                    <span class="hero__cta-label">Assistir Trailer</span>
+                    <span class="hero__cta-icon" aria-hidden="true">
+                        <svg viewBox="0 0 16 16" focusable="false">
+                            <path d="M5 3.5v9l7-4.5-7-4.5Z" fill="currentColor"></path>
+                        </svg>
+                    </span>
+                </a>
+            </div>
+
+            <p class="hero__scroll-hint" aria-hidden="true">ROLE PARA EXPLORAR</p>
+        </section>
+        <section id="marquee-personagens" class="marquee" aria-label="Destaques do filme">
+            <div class="marquee__viewport">
+                <div class="marquee__loop">
+                    <ul class="marquee__track">
+                        <li class="marquee__item">Super Mario Galaxy</li>
+                        <li class="marquee__separator" aria-hidden="true">/</li>
+                        <li class="marquee__item">Nos cinemas</li>
+                        <li class="marquee__separator" aria-hidden="true">/</li>
+                        <li class="marquee__item">Uma aventura pelo cosmos</li>
+                        <li class="marquee__separator" aria-hidden="true">/</li>
+                        <li class="marquee__item">Mario</li>
+                        <li class="marquee__separator" aria-hidden="true">/</li>
+                        <li class="marquee__item">Luigi</li>
+                        <li class="marquee__separator" aria-hidden="true">/</li>
+                        <li class="marquee__item">Rosalina</li>
+                        <li class="marquee__separator" aria-hidden="true">/</li>
+                        <li class="marquee__item">Peach</li>
+                    </ul>
+                    <ul class="marquee__track" aria-hidden="true">
+                        <li class="marquee__item">Super Mario Galaxy</li>
+                        <li class="marquee__separator">/</li>
+                        <li class="marquee__item">Nos cinemas</li>
+                        <li class="marquee__separator">/</li>
+                        <li class="marquee__item">Uma aventura pelo cosmos</li>
+                        <li class="marquee__separator">/</li>
+                        <li class="marquee__item">Mario</li>
+                        <li class="marquee__separator">/</li>
+                        <li class="marquee__item">Luigi</li>
+                        <li class="marquee__separator">/</li>
+                        <li class="marquee__item">Rosalina</li>
+                        <li class="marquee__separator">/</li>
+                        <li class="marquee__item">Peach</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="personagens" class="cast" aria-labelledby="cast-title">
+            <div class="cast__backdrop" aria-hidden="true"></div>
+            <div id="cast-particles" class="cast__particles" aria-hidden="true"></div>
+
+            <div class="cast__container">
+                <header class="cast__header">
+                    <p class="cast__eyebrow">CONHEÇA O ELENCO</p>
+                    <h2 id="cast-title" class="cast__title">Personagens</h2>
+                    <p class="cast__subtitle">OS HERÓIS E VILÕES DESTA AVENTURA GALÁCTICA</p>
+                </header>
+                <div class="cast__stage">
+                    <figure class="cast__item cast__item--mario">
+                        <img class="cast__image" src="assets/images/mario-original.webp" alt="Mario" loading="lazy">
+                        <figcaption class="cast__name">Mario</figcaption>
+                    </figure>
+                    <figure class="cast__item cast__item--luigi">
+                        <img class="cast__image" src="assets/images/luigi.webp" alt="Luigi" loading="lazy">
+                        <figcaption class="cast__name">Luigi</figcaption>
+                    </figure>
+                    <figure class="cast__item cast__item--peach">
+                        <img class="cast__image" src="assets/images/peach.webp" alt="Peach" loading="lazy">
+                        <figcaption class="cast__name">Peach</figcaption>
+                    </figure>
+                    <figure class="cast__item cast__item--rosalina">
+                        <img class="cast__image" src="assets/images/rosalina.webp" alt="Rosalina" loading="lazy">
+                        <figcaption class="cast__name">Rosalina</figcaption>
+                    </figure>
+                    <figure class="cast__item cast__item--yoshi">
+                        <img class="cast__image" src="assets/images/yoshi-perso.webp" alt="Yoshi" loading="lazy">
+                        <figcaption class="cast__name">Yoshi</figcaption>
+                    </figure>
+                    <figure class="cast__item cast__item--bowser-jr">
+                        <img class="cast__image" src="assets/images/bowser-jr.webp" alt="Bowser Jr." loading="lazy">
+                        <figcaption class="cast__name">Bowser Jr.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section id="trailers" class="trailers" aria-labelledby="trailers-title">
+            <div class="trailers__backdrop" aria-hidden="true"></div>
+            <p class="trailers__watermark" aria-hidden="true">TRAILERS</p>
+            <div class="trailers__container">
+                <header class="trailers__header">
+                    <p class="trailers__eyebrow">ASSISTA AGORA</p>
+                    <h2 id="trailers-title" class="trailers__title">Trailers oficiais</h2>
+                    <p class="trailers__subtitle">CLIPES DA AVENTURA NO ESPAÇO</p>
+                </header>
+                <div class="trailers__carousel" role="region" aria-roledescription="carrossel" aria-label="Trailers oficiais">
+                    <div class="trailers__frame">
+                        <div class="trailers__ring">
+                            <div class="trailers__viewport">
+                                <div class="trailers__poster">
+                                    <img class="trailers__poster-img" src="https://i.ytimg.com/vi/8uaQnl9Bbdw/hqdefault.jpg" alt="" loading="lazy">
+
+                                    <div class="trailers__poster-top">
+                                        <span class="trailers__poster-avatar" aria-hidden="true"></span>
+
+                                        <span class="trailers__poster-title">
+                                            Super Mario Galaxy: O Filme — trailer principal
+                                        </span>
+                                    </div>
+
+                                    <button type="button" class="trailers__play-btn" aria-label="Reproduzir trailer">
+                                        <span class="trailers__play-icon" aria-hidden="true"></span>
+                                    </button>
+
+                                    <div class="trailers__poster-bottom">
+                                        <button type="button" class="trailers__copy-link" aria-label="Copiar link do trailer">
+                                            <span aria-hidden="true"></span>
+                                        </button>
+
+                                        <a class="trailers__external-link trailers__fallback" target="_blank" rel="noopener noreferrer" hidden>
+                                            Assista no YouTube
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trailers__controls">
+                        <button type="button" class="trailers__arrow trailers__arrow--prev" aria-label="Trailer anterior" disabled>
+                            <span class="trailers__arrow-icon" aria-hidden="true">‹</span>
+                        </button>
+                        <div class="trailers__dots" role="group" aria-label="Selecionar trailer">
+                            <button type="button" class="trailers__dot is-active" aria-label="Trailer 1 de 4" aria-current="true" data-slide="0"></button>
+                            <button type="button" class="trailers__dot" aria-label="Trailer 2 de 4" data-slide="1"></button>
+                            <button type="button" class="trailers__dot" aria-label="Trailer 3 de 4" data-slide="2"></button>
+                            <button type="button" class="trailers__dot" aria-label="Trailer 4 de 4" data-slide="3"></button>
+                        </div>
+                        <button type="button" class="trailers__arrow trailers__arrow--next" aria-label="Próximo trailer">
+                            <span class="trailers__arrow-icon" aria-hidden="true">›</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="estreia" class="estreia" aria-labelledby="estreia-title">
+            <div class="estreia__backdrop" aria-hidden="true"></div>
+            <div class="estreia__stars" aria-hidden="true">
+                <img class="estreia__star estreia__star--top-left" src="assets/images/estrela-min.webp" alt="" loading="lazy">
+                <img class="estreia__star estreia__star--bottom-left" src="assets/images/estrela-min.webp" alt="" loading="lazy">
+                <img class="estreia__star estreia__star--top-right" src="assets/images/estrela-min.webp" alt="" loading="lazy">
+                <img class="estreia__star estreia__star--middle-right" src="assets/images/estrela-min.webp" alt="" loading="lazy">
+                <img class="estreia__star estreia__star--bottom-right" src="assets/images/estrela-min.webp" alt="" loading="lazy">
+            </div>
+            <div class="estreia__container">
+                <figure class="estreia__quote">
+                    <blockquote id="estreia-title" class="estreia__quote-text">
+                        Cada <span class="estreia__quote-highlight">estrela</span> guarda uma <br> história. A sua começa
+                        <span class="estreia__quote-highlight">agora.</span>
+                    </blockquote>
+                    <figcaption class="estreia__quote-credit">SUPER MARIO GALAXY: O FILME</figcaption>
+                </figure>
+                <div class="estreia__divider" aria-hidden="true"></div>
+                <div class="estreia__countdown" data-target-date="2026-12-25T00:00:00-03:00">
+                    <p id="estreia-countdown-label" class="estreia__eyebrow">ESTREIA NOS CINEMAS EM</p>
+                    <div class="estreia__counter" role="group" aria-labelledby="estreia-countdown-label" aria-live="off">
+                        <div class="estreia__unit estreia__unit--days">
+                            <span class="estreia__value">
+                                <span class="estreia__digits" data-countdown="days">00</span>
+                            </span>
+                            <span class="estreia__label">DIAS</span>
+                        </div>
+                        <span class="estreia__separator estreia__separator--days" aria-hidden="true">:</span>
+                        <div class="estreia__unit estreia__unit--hours">
+                            <span class="estreia__value">
+                                <span class="estreia__digits" data-countdown="hours">00</span>
+                            </span>
+                            <span class="estreia__label">HORAS</span>
+                        </div>
+                        <span class="estreia__separator estreia__separator--hours" aria-hidden="true">:</span>
+                        <div class="estreia__unit estreia__unit--minutes">
+                            <span class="estreia__value">
+                                <span class="estreia__digits" data-countdown="minutes">00</span>
+                            </span>
+                            <span class="estreia__label"><abbr title="minutos">MIN</abbr></span>
+                        </div>
+                        <span class="estreia__separator estreia__separator--minutes" aria-hidden="true">:</span>
+                        <div class="estreia__unit estreia__unit--seconds">
+                            <span class="estreia__value">
+                                <span class="estreia__digits" data-countdown="seconds">00</span>
+                            </span>
+                            <span class="estreia__label"><abbr title="segundos">SEG</abbr></span>
+                        </div>
+                    </div>
+                    <p class="estreia__date">Dia <span>25 de Dezembro, 2026</span></p>
+                </div>
+                <footer class="estreia__footer">
+                    <p class="estreia__project">Super Mario Galaxy: O Filme</p>
+                    <p class="estreia__disclaimer">
+                        Projeto conceitual para fins educacionais. Nintendo, Mario e personagens relacionados são marcas
+                        registradas da Nintendo Co., Ltd.
+                    </p>
+                </footer>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>
